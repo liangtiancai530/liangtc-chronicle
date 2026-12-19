@@ -770,6 +770,12 @@ const ARCHIVE_RAW: ArchivedDiaryYear[] = [
         body:
           "In the past few weeks I have been busy with ZMSA affairs and the year-end personnel changes. More interesting, though, was serving for the third time as a guide in Beijing for Danish students and teachers.\n\nThe first group of 60, in May, seems to have been the most successful one. The students and teachers — Jacob and others — were very nice and very cooperative, and by adding some extra programmes such as the acrobatics show and a Peking duck dinner, we earned a fair amount. Tina was also trained as a potential guide. The second group, led by Mr Kent and Helena in September, was good too, as they accepted the two extra programmes of acrobatics and duck dinner. But this week's third group, from November 30 to December 4, may be the worst economically: there were no additional paid services, and the students and teachers were less engaged and not at all cooperative about any kind of additional programme.\n\nStill, I do think I have learned something extra. Visiting the Temple of Heaven, which I had not been to for seven years, brought me up to date on the ticket policies and the changes to the park's internal arrangements. Visiting Tiananmen Square showed me how complicated the security check now is and what preparations are needed for entry. We will also visit the Juyongguan Great Wall, the Ming Tombs and the Sacred Way, none of which I have visited in the past seven years either, so I may learn something fresh and new there too. These experiences matter not because of the money, but because they refresh my knowledge and take me out of routine office work into something different.\n\nFortunately, at 56, I am physically fit enough to walk more than 20,000 steps a day — something I find very difficult for the young students, whose average age is 18 or 19, but a marvellous thing for me.\n\nTourism has recovered to some extent thanks to China's visa-free policy. Compared with the West, China offers stable and low prices, a safe environment and other advantages for visitors. I do hope this lasts for many years to come.",
       },
+      {
+        id: "2026-12-19",
+        date: "Dec 19, 2026 · Saturday — Reflections on the December 1–4 tour",
+        body:
+          "As I mentioned in my earlier entry, the December 1–4 tour was disappointing because I did not earn any money from the group. I felt that Jacob, the young group leader, was sluggish and uncooperative, which made the experience particularly frustrating.",
+      },
     ],
   },
 ];
